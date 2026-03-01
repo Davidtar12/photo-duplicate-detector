@@ -1,23 +1,23 @@
-# ✨ Welcome to Your Spark Template!
-You've just launched your brand-new Spark Template Codespace — everything’s fired up and ready for you to explore, build, and create with Spark!
+# photo-duplicate-detector
 
-This template is your blank canvas. It comes with a minimal setup to help you get started quickly with Spark development.
+Photo duplicate detection and cleanup utility using perceptual hashing — finds visually similar photos even with different file sizes or minor edits.
 
-🚀 What's Inside?
-- A clean, minimal Spark environment
-- Pre-configured for local development
-- Ready to scale with your ideas
-  
-🧠 What Can You Do?
+## Usage
 
-Right now, this is just a starting point — the perfect place to begin building and testing your Spark applications.
+Open `index.html` in a browser — the app runs entirely client-side.
 
-🧹 Just Exploring?
-No problem! If you were just checking things out and don’t need to keep this code:
+1. Drag and drop a folder of photos
+2. The app scans for duplicates using perceptual hashing
+3. Review matches side-by-side
+4. Select which copies to delete
 
-- Simply delete your Spark.
-- Everything will be cleaned up — no traces left behind.
+## Notes
 
-📄 License For Spark Template Resources 
+- Runs entirely in the browser — no photos are uploaded anywhere.
+- Uses perceptual hashing (pHash) to catch near-duplicates (resized, slightly edited, re-saved).
+- See `PRD.md` for product requirements and `CODEBASE_OVERVIEW.md` for technical architecture.
 
-The Spark Template files and resources from GitHub are licensed under the terms of the MIT license, Copyright GitHub, Inc.
+## Built with
+
+JavaScript · HTML · CSS  
+AI-assisted development (Claude, GitHub Copilot) — architecture, requirements, QA validation and debugging by me.
